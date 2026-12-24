@@ -1,0 +1,40 @@
+name: "Problema con la skin"
+description: "Qualcosa si vede male o la skin non si carica"
+title: "[Problema] "
+body:
+  - type: dropdown
+    id: programma
+    attributes:
+      label: "Dove la usi"
+      options:
+        - "Winamp"
+        - "WACUP"
+        - "Webamp"
+        - "Altro"
+    validations:
+      required: true
+  - type: input
+    id: versione
+    attributes:
+      label: "Versione del programma"
+      placeholder: "5.9.2"
+    validations:
+      required: false
+  - type: dropdown
+    id: finestra
+    attributes:
+      label: "Finestra interessata"
+      options:
+        - "Principale"
+        - "Equalizzatore"
+        - "Playlist"
+        - "Tutte"
+    validations:
+      required: true
+  - type: textarea
+    id: descrizione
+    attributes:
+      label: "Cosa succede"
+      description: "Descrivi il problema. Uno screenshot aiuta molto."
+    validations:
+      required: true
