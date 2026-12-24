@@ -1,0 +1,18 @@
+name: "Idea per la skin"
+description: "Proponi una modifica o una variante"
+title: "[Idea] "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: "La tua idea"
+      description: "Cosa cambieresti e perché?"
+    validations:
+      required: true
+  - type: textarea
+    id: esempi
+    attributes:
+      label: "Esempi"
+      description: "Immagini o link a cui ispirarsi."
+    validations:
+      required: false
